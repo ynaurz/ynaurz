@@ -2,7 +2,7 @@
 
 IT engineer in Prague working with **Microsoft Azure**, **Linux** and **automation**. I monitor production systems, find the root cause of failures and build tools that make routine work faster, often with AI.
 
-- 💼 System Integration Specialist at Blue Dynamic (Azure, SQL, CI/CD)
+- 💼 Integration Specialist at Blue Dynamic (Azure, SQL, CI/CD)
 - 🎓 Software Engineering student at VŠFS Prague
 - 🤖 Built a custom MCP server so Claude can work with Microsoft 365
 - 🎮 Co-developing a browser game with React and TypeScript (private repository)
@@ -25,4 +25,4 @@ IT engineer in Prague working with **Microsoft Azure**, **Linux** and **automati
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/yuriy-naurzbay/)
+[Portfolio](https://ynaurz.github.io) · [LinkedIn](https://www.linkedin.com/in/yuriy-naurzbay/) · [y.naurzbay01@gmail.com](mailto:y.naurzbay01@gmail.com)
